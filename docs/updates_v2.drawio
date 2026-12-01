@@ -1,0 +1,113 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="BoQtMMFhwMATIEgp8AXf">
+    <mxGraphModel dx="1030" dy="749" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-40" edge="1" parent="1" source="E10L_CgUgyvGDSSCmnTR-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="E10L_CgUgyvGDSSCmnTR-18" value="distribution updates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Omeka S core" vertex="1">
+          <mxGeometry height="30" width="120" x="150" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-41" edge="1" parent="1" source="E10L_CgUgyvGDSSCmnTR-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="E10L_CgUgyvGDSSCmnTR-19" value="security updates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="php-apache" vertex="1">
+          <mxGeometry height="30" width="120" x="150" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-42" edge="1" parent="1" source="E10L_CgUgyvGDSSCmnTR-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="E10L_CgUgyvGDSSCmnTR-20" value="security updates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Ubuntu" vertex="1">
+          <mxGeometry height="30" width="120" x="150" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-8" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=13;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="60" width="50" x="165" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-9" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=13;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="60" width="50" x="185" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-10" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=13;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="60" width="50" x="205" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="init-db.sql" vertex="1">
+          <mxGeometry height="30" width="120" x="150" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-36" edge="1" parent="1" source="E10L_CgUgyvGDSSCmnTR-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="E10L_CgUgyvGDSSCmnTR-27" value="security updates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="mariadb" vertex="1">
+          <mxGeometry height="30" width="120" x="150" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Omeka S core" vertex="1">
+          <mxGeometry height="30" width="120" x="440" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="php-apache" vertex="1">
+          <mxGeometry height="30" width="120" x="440" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Ubuntu" vertex="1">
+          <mxGeometry height="30" width="120" x="440" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-22" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=13;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="60" width="50" x="455" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-23" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=13;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="60" width="50" x="475" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-24" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=13;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="60" width="50" x="495" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="init-db.sql" vertex="1">
+          <mxGeometry height="30" width="120" x="440" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="mariadb" vertex="1">
+          <mxGeometry height="30" width="120" x="440" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Docker layers" vertex="1">
+          <mxGeometry height="30" width="60" x="20" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Media and theme files on block storage" vertex="1">
+          <mxGeometry height="30" width="60" x="20" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-32" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="Copy">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="280" y="360" as="sourcePoint" />
+            <mxPoint x="440" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-34" edge="1" parent="1" source="E10L_CgUgyvGDSSCmnTR-13" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="E10L_CgUgyvGDSSCmnTR-26" value="dump SQL to new init-db">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="300" y="230" as="sourcePoint" />
+            <mxPoint x="430" y="225" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-39" edge="1" parent="1" source="E10L_CgUgyvGDSSCmnTR-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="E10L_CgUgyvGDSSCmnTR-38" value="distribution updates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Modules" vertex="1">
+          <mxGeometry height="30" width="120" x="150" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Modules" vertex="1">
+          <mxGeometry height="30" width="120" x="440" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-43" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;flipH=1;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;legacyAnchorPoints=0;" value="" vertex="1">
+          <mxGeometry height="30" width="20" x="575" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-46" edge="1" parent="1" source="E10L_CgUgyvGDSSCmnTR-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="677.5" y="180" />
+              <mxPoint x="360" y="180" />
+            </Array>
+            <mxPoint x="360" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E10L_CgUgyvGDSSCmnTR-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Omeka S distribution updates may require db migrations" vertex="1">
+          <mxGeometry height="30" width="165" x="595" y="55" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
