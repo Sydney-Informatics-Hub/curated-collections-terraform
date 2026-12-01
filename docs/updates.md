@@ -18,5 +18,11 @@ For distribution updates, a new staging stack will be deployed with the migrated
 * all Omeka S items in the old instance are available in the new instance
 * specialised site visualisations like maps are still working
 
+In 2027, security and distribution updates will be run quarterly (exact dates to be scheduled in early 2027)
 
+* March
+* June
+* September
+* December
 
+A mailing list (hosted at USyd) will be established to notify users of both scheduled and unscheduled updates.
